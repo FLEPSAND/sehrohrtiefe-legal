@@ -1,0 +1,20 @@
+:root{--grund:#f3eee4;--flaeche:#fbf8f1;--akzent:#9a4a12;--tinte:#2a2622;--leise:#6e665c;--linie:#ddd4c4}
+@media (prefers-color-scheme:dark){:root{--grund:#1a1816;--flaeche:#24211e;--akzent:#ffb347;--tinte:#ece6dc;--leise:#a69c8f;--linie:#38332d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--grund);color:var(--tinte);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 16px 64px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+header img{width:56px;height:56px;border-radius:13px}
+header a{color:var(--tinte);text-decoration:none;font-weight:700;font-size:22px}
+h1{font-size:30px;line-height:1.2;margin:0 0 6px;color:var(--akzent);font-family:Georgia,"Times New Roman",serif}
+h2{font-size:20px;margin:32px 0 6px;font-family:Georgia,"Times New Roman",serif}
+.leise{color:var(--leise);font-size:15px}
+a{color:var(--akzent)}
+.karte{background:var(--flaeche);border:1px solid var(--linie);border-radius:14px;padding:20px 22px;margin:20px 0}
+.karte p{margin:6px 0 0}
+nav{margin-top:40px;padding-top:16px;border-top:1px solid var(--linie);font-size:15px;display:flex;gap:18px;flex-wrap:wrap}
+.held{text-align:center;margin:8px 0 32px}
+.held .bild{width:100%;height:auto;border-radius:14px;display:block}
+.held img.symbol{width:120px;height:120px;border-radius:27px;margin-top:-60px;border:4px solid var(--grund);position:relative}
+.held h1{font-size:38px;margin-top:10px}
+ul{padding-left:20px}
